@@ -1,0 +1,12 @@
+node_modules
+dist
+*.log
+.DS_Store
+
+# Local ML data and fitted artifacts (synthetic sample data remains tracked)
+backend/.venv/
+backend/storage/*.csv
+backend/model_artifacts/*.joblib
+backend/model_artifacts/*.json
+backend/__pycache__/
+backend/storage/*.json
